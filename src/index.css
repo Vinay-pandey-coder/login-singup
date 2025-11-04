@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+.errMsg{
+  text-align: center;
+  font-size: 25px;
+  background-color: rgb(6,162,214);
+  width: 300px;
+  margin: auto;
+  color: white;
+}
